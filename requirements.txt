@@ -1,0 +1,9 @@
+fastapi
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+langchain-pinecone
+langchain-cohere
+rank-bm25
+pinecone
+uvicorn
